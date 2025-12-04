@@ -208,3 +208,11 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 
 ## Code Standards
 See `.specify/memory/constitution.md` for code quality, testing, performance, security, and architecture principles.
+
+## Active Technologies
+- Python latest version, JavaScript (for Docusaurus) + Docusaurus, Node.js (for Docusaurus build), Python, ROS/ROS2 (for robotics examples), Docker, ONNX (optional, for model portability) (001-sdd-framework)
+
+## Recent Changes
+- 001-sdd-framework: Added Python latest version, JavaScript (for Docusaurus) + Docusaurus, Node.js (for Docusaurus build), Python, ROS/ROS2 (for robotics examples), Docker, ONNX (optional, for model portability)
+
+**Last updated**: 2025-12-03
