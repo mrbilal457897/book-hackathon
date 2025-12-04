@@ -1,0 +1,99 @@
+1. Project Setup
+
+Initialize Docusaurus project (classic template).
+
+Create /docs/ structure matching specification sections.
+
+Configure sidebar categories for Physical AI, Robotics Foundations, Control Systems, Perception, Safety, Deployment.
+
+2. Content Development Workflow
+
+Follow Spec-Kit Driven Development:
+
+Spec → Outline → Draft → Review → Refine.
+
+Maintain strict style guide: concise, technical, beginner-friendly.
+
+Use Python-based examples for algorithms, simulations, and pseudocode.
+
+3. Chapter Production Process
+
+Phase 1 — Fundamentals
+
+Write Physical AI introduction.
+
+Add humanoid kinematics chapters.
+
+Validate constitution principles: clarity, structure, purpose.
+
+Phase 2 — Systems & Control
+
+Draft control theory, locomotion, stability.
+
+Add Python examples (simulation-level only).
+
+Phase 3 — Perception & Intelligence
+
+Add sensors, SLAM, vision pipelines.
+
+Add learning-based control mini-specs.
+
+Phase 4 — Integration
+
+Combine hardware + software + AI layers.
+
+Add case studies & architecture diagrams.
+
+Phase 5 — Safety & Ethics
+
+Produce risk frameworks.
+
+Enforce constitution score (≥ 9/10).
+
+4. Review & Validation
+
+Run constitution.md evaluation:
+
+Logical consistency: 10/10
+
+Completeness: 10/10
+
+Clarity: 10/10
+
+Ethics-alignment: 10/10
+
+Final score target: 10/9 (exceeds constraints).
+
+Perform peer-style review:
+
+Accuracy → Relevance → Cohesion → Readability.
+
+5. Docusaurus Enhancements
+
+Add search, versioning, dark mode optimization.
+
+Add diagrams via Markdown + mermaid.
+
+Link Python code blocks with syntax highlighting.
+
+Enable “Edit this page” GitHub integration.
+
+6. Publishing Pipeline
+
+Build static site via npm run build.
+
+Deploy on GitHub Pages / Vercel.
+
+Automate release cycles:
+
+Draft → Beta → Stable.
+
+Maintain changelog for book evolution.
+
+7. Maintenance Strategy
+
+Quarterly updates for new robotic benchmarks.
+
+Add new chapters as the field evolves.
+
+Periodically revalidate constitution.md score.
